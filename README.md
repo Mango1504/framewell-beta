@@ -59,9 +59,9 @@ Keep the support folder next to `Framewell.exe`. Uninstall = delete folder.
 - Thermal readings best on NVIDIA/ASUS; may be missing elsewhere.
 
 ## Feedback
-- **Discord (fastest):** beta server invite opens with Wave 0 — link will
-  be posted here and on https://framewellgg.vercel.app. Channels:
-  #before-after for ping/FPS numbers, #bug-reports, #feature-requests.
+- **Discord (fastest):** join the beta server at
+  https://discord.gg/NZDFX5wXr6. Channels: #before-after for ping/FPS
+  numbers, #bug-reports, #feature-requests.
 - **GitHub issues:** use the bug / performance-report templates here.
 - "No change" results are useful data. Report them.
 

@@ -20,7 +20,7 @@
 - <carry forward / update from README known-issues>
 
 ## Feedback
-Discord: invite opens with Wave 0 (link on https://framewellgg.vercel.app) · Issues: use the templates in this
+Discord: https://discord.gg/NZDFX5wXr6 · Issues: use the templates in this
 repo. Before/after ping + FPS numbers especially welcome — "no change"
 counts as data.
 
