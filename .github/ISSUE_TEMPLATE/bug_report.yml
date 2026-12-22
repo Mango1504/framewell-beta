@@ -1,0 +1,63 @@
+name: Bug report
+description: Something broke, crashed, or behaved wrong
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Framewell version
+      placeholder: v0.1.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+      description: Run `winver` and paste the version/build.
+      placeholder: Windows 11 Pro, build 26300
+    validations:
+      required: true
+  - type: input
+    id: specs
+    attributes:
+      label: CPU / GPU / RAM
+      placeholder: Ryzen 7 6800H / RTX 3060 Laptop / 16 GB
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game (if relevant)
+      placeholder: Marvel Rivals / Valorant / none
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Connection tab\n2. Run server scan\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: undo
+    attributes:
+      label: If a fix was applied, did Undo restore things?
+      placeholder: Yes / No / N/A — details
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I downloaded Framewell from this repo's official release and the SHA-256 matched
+          required: true
+        - label: My screenshot/logs show nothing private
+          required: true

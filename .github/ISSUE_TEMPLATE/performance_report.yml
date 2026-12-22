@@ -1,0 +1,69 @@
+name: Performance report (before/after)
+description: Your measured ping / FPS / lag numbers — "no change" is useful data
+title: "[perf] "
+labels: ["performance-report"]
+body:
+  - type: input
+    id: game-city
+    attributes:
+      label: Game + your city
+      placeholder: Valorant, Bengaluru
+    validations:
+      required: true
+  - type: input
+    id: specs
+    attributes:
+      label: CPU / GPU / RAM / connection (Wi-Fi 2.4/5 GHz or Ethernet)
+      placeholder: Ryzen 7 6800H / RTX 3060 Laptop / 16 GB / Wi-Fi 5 GHz
+    validations:
+      required: true
+  - type: input
+    id: ping-before
+    attributes:
+      label: Ping BEFORE (server + ms)
+      placeholder: Singapore, 46 ms median, spikes to 113 ms
+    validations:
+      required: true
+  - type: input
+    id: ping-after
+    attributes:
+      label: Ping AFTER (server + ms)
+      placeholder: Singapore, 44 ms median, spikes to 58 ms
+    validations:
+      required: true
+  - type: input
+    id: fps-before
+    attributes:
+      label: FPS BEFORE (avg + 1% low if you have it, same scene/settings)
+      placeholder: 142 avg / 98 1% low, training range, low settings
+  - type: input
+    id: fps-after
+    attributes:
+      label: FPS AFTER (same scene/settings as before)
+      placeholder: 151 avg / 104 1% low
+  - type: input
+    id: measured-how
+    attributes:
+      label: How did you measure FPS?
+      placeholder: Framewell capture / in-game counter / RTSS
+  - type: textarea
+    id: fix-applied
+    attributes:
+      label: What did Framewell find and what fix did you apply?
+      placeholder: "Diagnosis: 2.4 GHz Wi-Fi jitter. Fix: switched to 5 GHz + background trim."
+    validations:
+      required: true
+  - type: input
+    id: verdict
+    attributes:
+      label: Verdict in one line
+      placeholder: Lag spikes gone / no change / worse — say it straight
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Sharing permission
+      options:
+        - label: You may quote my numbers/screenshot publicly (with my username, no real name)
+          required: false
